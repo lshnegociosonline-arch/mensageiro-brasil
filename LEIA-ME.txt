@@ -1,0 +1,3 @@
+PROTÓTIPO ANDROID — O MENSAGEIRO BRASIL
+Código-fonte, não APK compilado. Abra a pasta no Android Studio com SDK 35 e JDK 17, sincronize Gradle e use Build > Build APK(s). Alternativamente, envie o conteúdo da pasta (incluindo .github) a um repositório GitHub e execute Compilar APK em Actions; baixe o artefato gerado.
+Teste antes de iniciar uma live: grave a tela, abra o controle, digite um nome, gere e narre. Confira se o controle não aparece e se não deixa uma área preta. Confira áudio e teclado. FLAG_SECURE protege a janela, mas o comportamento da captura varia. A voz é a do mecanismo Android em português, não necessariamente Antonio. Não há leitura automática do TikTok. O botão Encerrar live narra a despedida, não encerra a transmissão do TikTok.
